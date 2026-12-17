@@ -29,5 +29,5 @@ AWS | Terraform | Docker | GitHub Actions | Python
 
 ### 📫 Connect
 
-- LinkedIn: [Add your LinkedIn URL]
-- GitHub: [Add your GitHub URL]
+- LinkedIn: [linkedin.com/in/abhilakshya-gusain](https://www.linkedin.com/in/abhilakshya-gusain-37980828a/)
+- GitHub: [github.com/Abhilakshya-Gusain](https://github.com/Abhilakshya-Gusain)
