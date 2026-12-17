@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Abhilakshya 👋
 
-<!--
-**Abhilakshya-Gusain/Abhilakshya-Gusain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Junior DevOps Engineer
 
-Here are some ideas to get you started:
+I'm passionate about cloud infrastructure, automation, CI/CD, and building reliable applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- **Cloud:** AWS
+- **Infrastructure as Code:** Terraform
+- **Containers:** Docker
+- **CI/CD:** GitHub Actions
+- **Programming:** Python, JavaScript, Node.js
+- **Operating Systems:** Linux
+- **Version Control:** Git and GitHub
+
+### 🚀 Projects
+
+Currently building hands-on projects in:
+
+- AWS Infrastructure Automation with Terraform
+- Dockerized Node.js Applications
+- CI/CD Pipelines using GitHub Actions
+- AWS Serverless Applications and Monitoring
+
+### 📚 Currently Learning
+
+AWS | Terraform | Docker | GitHub Actions | Python
+
+### 📫 Connect
+
+- LinkedIn: [Add your LinkedIn URL]
+- GitHub: [Add your GitHub URL]
